@@ -1,0 +1,28 @@
+{
+  "name": "PowerSuite",
+  "short_name": "PowerSuite",
+  "description": "A collection of electrical engineering calculators for power conversion, fault current, and cable sizing.",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "229x229",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#4A6572",
+  "background_color": "#F0F4F7",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone"
+}

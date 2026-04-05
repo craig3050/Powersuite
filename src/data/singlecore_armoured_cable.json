@@ -1,0 +1,251 @@
+
+[
+  {
+    "area": 50,
+    "ratings": {
+      "C_2_CABLES": 237,
+      "C_3_CABLES": 220,
+      "F_2_CABLES": 282,
+      "F_3_CABLES_FLAT": 232,
+      "F_3_CABLES_TREFOIL": 222,
+      "D_SINGLES_DUCTED": 199
+    },
+    "dimensions": {
+      "overall_diameter_mm": 17.5,
+      "weight_kg_km": 800
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 70,
+    "ratings": {
+      "C_2_CABLES": 303,
+      "C_3_CABLES": 277,
+      "F_2_CABLES": 357,
+      "F_3_CABLES_FLAT": 299,
+      "F_3_CABLES_TREFOIL": 285,
+      "D_SINGLES_DUCTED": 241
+    },
+    "dimensions": {
+      "overall_diameter_mm": 20.2,
+      "weight_kg_km": 960
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 95,
+    "ratings": {
+      "C_2_CABLES": 367,
+      "C_3_CABLES": 333,
+      "F_2_CABLES": 436,
+      "F_3_CABLES_FLAT": 352,
+      "F_3_CABLES_TREFOIL": 346,
+      "D_SINGLES_DUCTED": 282
+    },
+    "dimensions": {
+      "overall_diameter_mm": 22.3,
+      "weight_kg_km": 1240
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 120,
+    "ratings": {
+      "C_2_CABLES": 425,
+      "C_3_CABLES": 383,
+      "F_2_CABLES": 504,
+      "F_3_CABLES_FLAT": 405,
+      "F_3_CABLES_TREFOIL": 397,
+      "D_SINGLES_DUCTED": 311
+    },
+    "dimensions": {
+      "overall_diameter_mm": 24.2,
+      "weight_kg_km": 1510
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 150,
+    "ratings": {
+      "C_2_CABLES": 488,
+      "C_3_CABLES": 437,
+      "F_2_CABLES": 566,
+      "F_3_CABLES_FLAT": 462,
+      "F_3_CABLES_TREFOIL": 463,
+      "D_SINGLES_DUCTED": 342
+    },
+    "dimensions": {
+      "overall_diameter_mm": 27.4,
+      "weight_kg_km": 1900
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 185,
+    "ratings": {
+      "C_2_CABLES": 557,
+      "C_3_CABLES": 496,
+      "F_2_CABLES": 643,
+      "F_3_CABLES_FLAT": 529,
+      "F_3_CABLES_TREFOIL": 518,
+      "D_SINGLES_DUCTED": 375
+    },
+    "dimensions": {
+      "overall_diameter_mm": 30.0,
+      "weight_kg_km": 2320
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 240,
+    "ratings": {
+      "C_2_CABLES": 656,
+      "C_3_CABLES": 579,
+      "F_2_CABLES": 749,
+      "F_3_CABLES_FLAT": 626,
+      "F_3_CABLES_TREFOIL": 600,
+      "D_SINGLES_DUCTED": 419
+    },
+    "dimensions": {
+      "overall_diameter_mm": 32.8,
+      "weight_kg_km": 2930
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 300,
+    "ratings": {
+      "C_2_CABLES": 755,
+      "C_3_CABLES": 662,
+      "F_2_CABLES": 842,
+      "F_3_CABLES_FLAT": 707,
+      "F_3_CABLES_TREFOIL": 679,
+      "D_SINGLES_DUCTED": 459
+    },
+    "dimensions": {
+      "overall_diameter_mm": 35.6,
+      "weight_kg_km": 3580
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 400,
+    "ratings": {
+      "C_2_CABLES": 853,
+      "C_3_CABLES": 737,
+      "F_2_CABLES": 929,
+      "F_3_CABLES_FLAT": 813,
+      "F_3_CABLES_TREFOIL": 775,
+      "D_SINGLES_DUCTED": 489
+    },
+    "dimensions": {
+      "overall_diameter_mm": 40.5,
+      "weight_kg_km": 4600
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 500,
+    "ratings": {
+      "C_2_CABLES": 962,
+      "C_3_CABLES": 791,
+      "F_2_CABLES": 1032,
+      "F_3_CABLES_FLAT": 928,
+      "F_3_CABLES_TREFOIL": 887,
+      "D_SINGLES_DUCTED": 523
+    },
+    "dimensions": {
+      "overall_diameter_mm": 44.2,
+      "weight_kg_km": 5770
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 630,
+    "ratings": {
+      "C_2_CABLES": 1082,
+      "C_3_CABLES": 861,
+      "F_2_CABLES": 1139,
+      "F_3_CABLES_FLAT": 1049,
+      "F_3_CABLES_TREFOIL": 1017,
+      "D_SINGLES_DUCTED": 563
+    },
+    "dimensions": {
+      "overall_diameter_mm": 48.8,
+      "weight_kg_km": 7250
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 800,
+    "ratings": {
+      "C_2_CABLES": 1170,
+      "C_3_CABLES": 904,
+      "F_2_CABLES": 1204,
+      "F_3_CABLES_FLAT": 1141,
+      "F_3_CABLES_TREFOIL": 1105,
+      "D_SINGLES_DUCTED": 587
+    },
+    "dimensions": {
+      "overall_diameter_mm": 55.4,
+      "weight_kg_km": 9381
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 1000,
+    "ratings": {
+      "C_2_CABLES": 1261,
+      "C_3_CABLES": 961,
+      "F_2_CABLES": 1289,
+      "F_3_CABLES_FLAT": 1214,
+      "F_3_CABLES_TREFOIL": 1210,
+      "D_SINGLES_DUCTED": 621
+    },
+    "dimensions": {
+      "overall_diameter_mm": 60.6,
+      "weight_kg_km": 11540
+    },
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D3A from BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/dganvma0/bs-6724-copper-conductor-single-core-awa-lszh-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  }
+]
+    

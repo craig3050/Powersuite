@@ -1,0 +1,408 @@
+
+[
+  {
+    "area": 1.5,
+    "ratings": {
+      "E_1_PH": 22,
+      "E_3_PH": 19,
+      "D_1_PH": 22,
+      "D_3_PH": 18
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 12.6,
+        "weight_kg_km": 330
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 13.5,
+        "weight_kg_km": 365
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 2.5,
+    "ratings": {
+      "E_1_PH": 31,
+      "E_3_PH": 26,
+      "D_1_PH": 29,
+      "D_3_PH": 24
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 14.1,
+        "weight_kg_km": 390
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 15,
+        "weight_kg_km": 438
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 4.0,
+    "ratings": {
+      "E_1_PH": 41,
+      "E_3_PH": 35,
+      "D_1_PH": 37,
+      "D_3_PH": 30
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 15.3,
+        "weight_kg_km": 464
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 16.4,
+        "weight_kg_km": 532
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 6.0,
+    "ratings": {
+      "E_1_PH": 53,
+      "E_3_PH": 45,
+      "D_1_PH": 46,
+      "D_3_PH": 38
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 16.6,
+        "weight_kg_km": 568
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 18.7,
+        "weight_kg_km": 764
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 10.0,
+    "ratings": {
+      "E_1_PH": 72,
+      "E_3_PH": 62,
+      "D_1_PH": 60,
+      "D_3_PH": 50
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 19.5,
+        "weight_kg_km": 866
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 21.1,
+        "weight_kg_km": 1013
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 16.0,
+    "ratings": {
+      "E_1_PH": 97,
+      "E_3_PH": 83,
+      "D_1_PH": 78,
+      "D_3_PH": 64
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 21.6,
+        "weight_kg_km": 1152
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 23.4,
+        "weight_kg_km": 1360
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 25.0,
+    "ratings": {
+      "E_1_PH": 128,
+      "E_3_PH": 110,
+      "D_1_PH": 99,
+      "D_3_PH": 82
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 23.6,
+        "weight_kg_km": 1800
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 26.1,
+        "weight_kg_km": 2160
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 35.0,
+    "ratings": {
+      "E_1_PH": 157,
+      "E_3_PH": 135,
+      "D_1_PH": 119,
+      "D_3_PH": 98
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 25.7,
+        "weight_kg_km": 2230
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 28.6,
+        "weight_kg_km": 2690
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 50.0,
+    "ratings": {
+      "E_1_PH": 190,
+      "E_3_PH": 163,
+      "D_1_PH": 140,
+      "D_3_PH": 116
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 28.5,
+        "weight_kg_km": 2490
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 32,
+        "weight_kg_km": 3130
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 70.0,
+    "ratings": {
+      "E_1_PH": 241,
+      "E_3_PH": 207,
+      "D_1_PH": 173,
+      "D_3_PH": 143
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 32.2,
+        "weight_kg_km": 3290
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 37.7,
+        "weight_kg_km": 4500
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 95.0,
+    "ratings": {
+      "E_1_PH": 291,
+      "E_3_PH": 251,
+      "D_1_PH": 204,
+      "D_3_PH": 169
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 37,
+        "weight_kg_km": 4440
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 41.7,
+        "weight_kg_km": 5600
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 120.0,
+    "ratings": {
+      "E_1_PH": 336,
+      "E_3_PH": 290,
+      "D_1_PH": 231,
+      "D_3_PH": 192
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 40.4,
+        "weight_kg_km": 5470
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 47.1,
+        "weight_kg_km": 7400
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 150.0,
+    "ratings": {
+      "E_1_PH": 386,
+      "E_3_PH": 332,
+      "D_1_PH": 261,
+      "D_3_PH": 217
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 45.5,
+        "weight_kg_km": 6930
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 51.4,
+        "weight_kg_km": 8780
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 185.0,
+    "ratings": {
+      "E_1_PH": 439,
+      "E_3_PH": 378,
+      "D_1_PH": 292,
+      "D_3_PH": 243
+    },
+    "dimensions": [
+      {
+        "cores": 4,
+        "overall_diameter_mm": 58.6,
+        "weight_kg_km": 10630
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 240.0,
+    "ratings": {
+      "E_1_PH": 516,
+      "E_3_PH": 445,
+      "D_1_PH": 336,
+      "D_3_PH": 280
+    },
+    "dimensions": [
+      {
+        "cores": 4,
+        "overall_diameter_mm": 63,
+        "weight_kg_km": 13390
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 300.0,
+    "ratings": {
+      "E_1_PH": 592,
+      "E_3_PH": 510,
+      "D_1_PH": 379,
+      "D_3_PH": 316
+    },
+    "dimensions": [
+      {
+        "cores": 4,
+        "overall_diameter_mm": 63,
+        "weight_kg_km": 14990
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  },
+  {
+    "area": 400.0,
+    "ratings": {
+      "E_1_PH": 683,
+      "E_3_PH": 590,
+      "D_1_PH": 0,
+      "D_3_PH": 0
+    },
+    "dimensions": [
+      {
+        "cores": 4,
+        "overall_diameter_mm": 75.3,
+        "weight_kg_km": 18910
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://www.elandcables.com/media/3ljpmrxt/bs-5467-copper-conductor-multi-core-swa-pvc-basec-0-6-1kv-cable-datasheet.pdf"
+    }
+  }
+]

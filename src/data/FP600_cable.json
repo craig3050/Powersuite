@@ -1,0 +1,203 @@
+
+[
+  {
+    "area": 10.0,
+    "ratings": {
+      "E_1_PH": 72,
+      "E_3_PH": 62,
+      "D_1_PH": 60,
+      "D_3_PH": 50
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 24.9,
+        "weight_kg_km": 1125
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 26.5,
+        "weight_kg_km": 1250
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 16.0,
+    "ratings": {
+      "E_1_PH": 97,
+      "E_3_PH": 83,
+      "D_1_PH": 78,
+      "D_3_PH": 64
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 27.4,
+        "weight_kg_km": 1350
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 29.3,
+        "weight_kg_km": 1500
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 25.0,
+    "ratings": {
+      "E_1_PH": 128,
+      "E_3_PH": 110,
+      "D_1_PH": 99,
+      "D_3_PH": 82
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 32.4,
+        "weight_kg_km": 1975
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 33.6,
+        "weight_kg_km": 2325
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 35.0,
+    "ratings": {
+      "E_1_PH": 157,
+      "E_3_PH": 135,
+      "D_1_PH": 119,
+      "D_3_PH": 98
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 35.2,
+        "weight_kg_km": 2375
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 37.7,
+        "weight_kg_km": 2825
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 50.0,
+    "ratings": {
+      "E_1_PH": 190,
+      "E_3_PH": 163,
+      "D_1_PH": 140,
+      "D_3_PH": 116
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 36.2,
+        "weight_kg_km": 2775
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 39.1,
+        "weight_kg_km": 3400
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 70.0,
+    "ratings": {
+      "E_1_PH": 241,
+      "E_3_PH": 207,
+      "D_1_PH": 173,
+      "D_3_PH": 143
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 39.8,
+        "weight_kg_km": 3550
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 43.8,
+        "weight_kg_km": 4450
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 95.0,
+    "ratings": {
+      "E_1_PH": 291,
+      "E_3_PH": 251,
+      "D_1_PH": 204,
+      "D_3_PH": 169
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 43.7,
+        "weight_kg_km": 4500
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 47.6,
+        "weight_kg_km": 5625
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  },
+  {
+    "area": 120.0,
+    "ratings": {
+      "E_1_PH": 336,
+      "E_3_PH": 290,
+      "D_1_PH": 231,
+      "D_3_PH": 192
+    },
+    "dimensions": [
+      {
+        "cores": 3,
+        "overall_diameter_mm": 46.0,
+        "weight_kg_km": 5400
+      },
+      {
+        "cores": 4,
+        "overall_diameter_mm": 51.8,
+        "weight_kg_km": 6900
+      }
+    ],
+    "Cable Data Reference": {
+      "Current Carrying Capacity": "Table 4D4A BS 7671",
+      "Datasheet Reference": "https://datasheet.prysmian.com/pdf/datasheet/en-GB/312426/GB00_FP600s"
+    }
+  }
+]
